@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-06-25T18:44:00Z",
+  "clients": [
+    {
+      "id": "CL-001",
+      "name": "Superstarsoundz",
+      "status": "active",
+      "plan": "affiliate-content",
+      "start_date": "2025-01-15",
+      "monthly_value": 0,
+      "notes": "Affiliate content site - music gear reviews and buying guides"
+    },
+    {
+      "id": "CL-002",
+      "name": "Ghetto Superstars",
+      "status": "active",
+      "plan": "full-service",
+      "start_date": "2025-06-01",
+      "monthly_value": 0,
+      "notes": "DJ brand - website, SEO, AI tools, reporting"
+    }
+  ]
+}

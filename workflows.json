@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-06-25T18:44:00Z",
+  "available": [
+    {
+      "name": "lead-capture-outreach",
+      "trigger": "webhook",
+      "description": "Save lead, send welcome email, Telegram notification",
+      "enabled": true
+    },
+    {
+      "name": "daily-prospect-outreach",
+      "trigger": "cron",
+      "schedule": "0 6 * * *",
+      "description": "Fetch prospects, run SEO audits, send outreach emails",
+      "enabled": true
+    },
+    {
+      "name": "client-onboarding",
+      "trigger": "webhook",
+      "description": "Create client, add to monitoring, send onboarding email",
+      "enabled": true
+    },
+    {
+      "name": "weekly-seo-report",
+      "trigger": "cron",
+      "schedule": "0 5 * * 1",
+      "description": "Fetch active clients, run audits, send weekly reports",
+      "enabled": true
+    }
+  ]
+}

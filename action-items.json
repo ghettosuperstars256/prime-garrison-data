@@ -1,0 +1,270 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-06-25T18:44:00Z",
+  "items": [
+    {
+      "id": "AI-001",
+      "date": "2026-06-03",
+      "division": "GROWTH",
+      "impact": 5,
+      "effort": 3,
+      "action": "Create Software/Plugins content category + landing page on SSZ",
+      "details": "/gear/software-plugins/ returns 404. Software/plugins are highest margin affiliate products (Plugin Boutique 20-30%, Splice, LANDR). Need dedicated category page with 3-5 buying guides. AI Music Tools post exists but is standalone, not part of category structure. STILL OPEN Day 21.",
+      "url": "https://superstarsoundz.com/gear/",
+      "status": "open"
+    },
+    {
+      "id": "AI-002",
+      "date": "2026-06-03",
+      "division": "GROWTH",
+      "impact": 4,
+      "effort": 2,
+      "action": "Register for Plugin Boutique + diversify affiliate programs",
+      "details": "Plugin Boutique (20-30% commission) + B&H Photo (CJ), Guitar Center (CJ), PreSonus (ShareASale), Splice (Impact Radius). Amazon Associates cut commissions up to 50% in May 2026. Zero SSS coverage on PB/Splice currently. STILL OPEN Day 21.",
+      "url": "https://www.pluginboutique.com/",
+      "status": "open"
+    },
+    {
+      "id": "AI-003",
+      "date": "2026-06-08",
+      "division": "GROWTH",
+      "impact": 4,
+      "effort": 1,
+      "action": "Register for Splice Affiliate Program",
+      "details": "splice.com/affiliates active. Splice is top-3 music production platform with Rent-to-Own plugins, sample packs, DAW integrations. High conversion potential. STILL OPEN Day 16.",
+      "url": "https://splice.com/affiliates",
+      "status": "open"
+    },
+    {
+      "id": "AI-004",
+      "date": "2026-06-09",
+      "division": "GROWTH",
+      "impact": 4,
+      "effort": 2,
+      "action": "Create \"Best DAWs 2026\" comparison post",
+      "details": "SSS has software/plugins post and AI tools post but no dedicated DAW comparison. Ableton, FL Studio, Logic Pro, Pro Tools, Cubase are high-search-volume keywords. Splice now has Ableton + Pro Tools integrations. STILL OPEN Day 15.",
+      "url": "https://superstarsoundz.com/best-music-software-plugins-in-2026-daws-vsts-ai-tools-2/",
+      "status": "open"
+    },
+    {
+      "id": "AI-005",
+      "date": "2026-06-03",
+      "division": "GROWTH",
+      "impact": 3,
+      "effort": 3,
+      "action": "Create a Deals/Coupon page on SSZ",
+      "details": "/deals/ returns 404. MusicRadar runs sales roundups driving significant traffic. SSS has a deals post but no dedicated /deals/ landing page. STILL OPEN Day 21.",
+      "url": "https://superstarsoundz.com",
+      "status": "open"
+    },
+    {
+      "id": "AI-006",
+      "date": "2026-06-03",
+      "division": "GROWTH",
+      "impact": 3,
+      "effort": 2,
+      "action": "Add Product schema markup to ALL blog posts",
+      "details": "Review schema now detected on sampled posts but Product schema still missing on all. Need Product structured data for SERP rich snippets. STILL OPEN Day 21.",
+      "url": "https://superstarsoundz.com/best-dj-controllers-under-500/",
+      "status": "open"
+    },
+    {
+      "id": "AI-007",
+      "date": "2026-06-04",
+      "division": "GROWTH",
+      "impact": 3,
+      "effort": 2,
+      "action": "Create \"Best AI Music Platforms 2026\" post",
+      "details": "Spotify+UMG AI covers deal (May 2026) normalizes AI music. SSS has AI Tools post but needs dedicated platforms post covering Spotify AI, Suno, Udio, Boomy for affiliate revenue. STILL OPEN Day 20.",
+      "url": "https://superstarsoundz.com/best-ai-music-tools-in-2026-creation-mastering-production/",
+      "status": "open"
+    },
+    {
+      "id": "AI-008",
+      "date": "2026-06-04",
+      "division": "GROWTH",
+      "impact": 3,
+      "effort": 3,
+      "action": "Create guitar category hub page",
+      "details": "4 guitar posts (Amps, Bass, Acoustic, Electric) but no cross-linking hub. Create /best-guitars-2026/ hub page linking all guitar content for topical authority. STILL OPEN Day 20.",
+      "url": "https://superstarsoundz.com/best-electric-guitars-under-300-in-2026-top-5-budget-picks/",
+      "status": "open"
+    },
+    {
+      "id": "AI-009",
+      "date": "2026-06-08",
+      "division": "GROWTH",
+      "impact": 3,
+      "effort": 2,
+      "action": "Create \"Best Headphones Under $200\" comparison hub",
+      "details": "Post /best-headphones-under-200/ is live. SoundGuys heavily covering headphone market. SSS needs comparison hub linking all headphone content for topical authority. STILL OPEN Day 16.",
+      "url": "https://superstarsoundz.com/best-headphones-under-200/",
+      "status": "open"
+    },
+    {
+      "id": "AI-010",
+      "date": "2026-06-09",
+      "division": "GROWTH",
+      "impact": 3,
+      "effort": 2,
+      "action": "Create \"Best Studio Monitors Under $500\" updated post",
+      "details": "Studio Monitors post re-published 2026-06-04. Competitors actively covering new monitor releases. Need updated 2026 version with current products (Yamaha HS8, KRK Rokit G4, JBL 305P MkIII, Adam Audio T5V). STILL OPEN Day 15.",
+      "url": "https://superstarsoundz.com/best-studio-monitors-under-500/",
+      "status": "open"
+    },
+    {
+      "id": "AI-011",
+      "date": "2026-06-09",
+      "division": "GROWTH",
+      "impact": 3,
+      "effort": 2,
+      "action": "Create \"Best Microphones for Streaming 2026\" post",
+      "details": "Streaming setup post exists but no dedicated mic-for-streaming guide. Elgato, Shure MV7+, Rode PodMic USB, HyperX QuadCast S all popular. High affiliate potential via Amazon/B&H. STILL OPEN Day 15.",
+      "url": "https://superstarsoundz.com/best-streaming-setup-in-2026-complete-gear-guide-for-musicians/",
+      "status": "open"
+    },
+    {
+      "id": "AI-012",
+      "date": "2026-06-10",
+      "division": "SITES",
+      "impact": 3,
+      "effort": 1,
+      "action": "Fix duplicate H1s on 9 posts",
+      "details": "Posts with 2 H1 tags each: /best-studio-monitors-under-500/, /best-turntables-djs/, /best-midi-controllers-music-production/, /best-studio-subwoofers/, /pioneer-dj-ddj-flx4-vs-alphatheta-ddj-flx2-which-should-you-buy/, /best-dj-mixers-under-500/, /best-headphones-under-200/, /best-dj-controllers-under-500/, /best-audio-gear-deals-sales-save-money-on-professional-equipment/. Remove extra H1 from each post. STILL OPEN Day 14. VERIFIED 2026-06-19: ALL 9 posts confirmed with duplicate H1s.",
+      "url": "https://superstarsoundz.com/best-studio-monitors-under-500/",
+      "status": "open"
+    },
+    {
+      "id": "AI-013",
+      "date": "2026-06-19",
+      "division": "GROWTH",
+      "impact": 3,
+      "effort": 2,
+      "action": "Create \"Best Audio Interfaces 2026\" comparison post",
+      "details": "SSS has audio interfaces post but it's under-200 focused. Need updated comparison covering budget to pro (Focusrite, Universal Audio, MOTU, PreSonus). High affiliate potential via B&H/CJ. STILL OPEN Day 5.",
+      "url": "https://superstarsoundz.com/best-audio-interfaces-under-200/",
+      "status": "open"
+    },
+    {
+      "id": "AI-014",
+      "date": "2026-06-19",
+      "division": "GROWTH",
+      "impact": 3,
+      "effort": 2,
+      "action": "Create \"Qobuz vs Spotify vs Tidal\" streaming comparison",
+      "details": "Qobuz is one of the fastest-growing streaming platforms. SSS has no streaming service comparison content. High affiliate potential via Qobuz referral program. STILL OPEN Day 5.",
+      "url": "https://www.digitalmusicnews.com/2026/05/26/qobuz-fastest-growing-streaming-music-platforms/",
+      "status": "open"
+    },
+    {
+      "id": "AI-015",
+      "date": "2026-06-19",
+      "division": "GROWTH",
+      "impact": 3,
+      "effort": 2,
+      "action": "Create \"Best Website Builders for Musicians 2026\" post",
+      "details": "SSS audience (musicians, DJs) increasingly needs websites. Affiliate opportunity via Wix ($20-40/referral), Squarespace, Hostinger ($50-130/referral). Create comparison post targeting musician niche. STILL OPEN Day 5.",
+      "url": "https://www.techradar.com/news/best-website-builders",
+      "status": "open"
+    },
+    {
+      "id": "AI-016",
+      "date": "2026-06-19",
+      "division": "GROWTH",
+      "impact": 3,
+      "effort": 2,
+      "action": "Create \"Akai MPC 3.9 + New Hardware\" content",
+      "details": "Akai announced MPC 3.9 OS update (June 18) turning standalone MPCs into full synthesizers. Also refreshed MPC One G2 and MPC Key 37 G2 (4x more power). SSS lists Akai products. Timely content opportunity. STILL OPEN Day 5.",
+      "url": "https://www.engadget.com/akai-refreshes-the-mpc-one-and-key-37-workstations-140000489.html",
+      "status": "open"
+    },
+    {
+      "id": "AI-017",
+      "date": "2026-06-10",
+      "division": "GROWTH",
+      "impact": 3,
+      "effort": 2,
+      "action": "Create \"Bose Record Label + StreamUnlimited\" content",
+      "details": "Bose launched its own record label (June 17) + acquired StreamUnlimited (June 9). Combined, Bose is transforming from hardware to media brand. SSS covers Bose products \u2014 timely content opportunity. STILL OPEN Day 14.",
+      "url": "https://www.digitalmusicnews.com",
+      "status": "open"
+    },
+    {
+      "id": "AI-018",
+      "date": "2026-06-09",
+      "division": "INTEL",
+      "impact": 3,
+      "effort": 1,
+      "action": "Monitor Superbooth 2026 synth/gear announcements",
+      "details": "Superbooth 27 (Berlin, June 2026) is live. Major synth manufacturers typically announce new hardware. Akai announced MPC 3.9 OS + refreshed hardware (June 18). SSS should monitor for new product announcements.",
+      "url": "https://www.musicradar.com/news",
+      "status": "open"
+    },
+    {
+      "id": "AI-019",
+      "date": "2026-06-19",
+      "division": "INTEL",
+      "impact": 3,
+      "effort": 1,
+      "action": "Track CISAC AVR+ global format launch",
+      "details": "CISAC introduced AVR+ Global Format for Audiovisual Music Data (June 18). Standardizes music data across film/TV/games. Relevant for SSS coverage of sync licensing. STILL OPEN Day 5.",
+      "url": "https://www.digitalmusicnews.com/2026/06/18/cisac-introduces-avrplus-global-format/",
+      "status": "open"
+    },
+    {
+      "id": "AI-020",
+      "date": "2026-06-19",
+      "division": "INTEL",
+      "impact": 3,
+      "effort": 1,
+      "action": "Track X vs Music Publishers lawsuit momentum",
+      "details": "Cox v. Sony Supreme Court ruling shifts copyright liability landscape. X arguing platform not liable for user piracy. Outcome could reshape music publishing enforcement. STILL OPEN Day 5.",
+      "url": "https://www.digitalmusicnews.com/2026/06/18/elon-musk-x-music-publishers-lawsuit/",
+      "status": "open"
+    },
+    {
+      "id": "AI-021",
+      "date": "2026-06-19",
+      "division": "INTEL",
+      "impact": 3,
+      "effort": 1,
+      "action": "Track affiliate marketing trends 2026",
+      "details": "Key trend: AI-driven affiliate content, influencer-affiliate convergence. Relevant for SSS affiliate strategy. STILL OPEN Day 5. NEW DATA: Yahoo Finance reports 120+ data points on 2026 affiliate market. Hostinger stats show continued growth. Affiverse lists 10 trends reshaping the space.",
+      "url": "https://www.yahoo.com/finance/news/affiliate-marketing-statistics-2026-market-size-growth-120-data-points-120000489.html",
+      "status": "open"
+    },
+    {
+      "id": "AI-022",
+      "date": "2026-06-22",
+      "division": "INTEL",
+      "impact": 3,
+      "effort": 1,
+      "action": "Track \"Is frontend development dying?\" 2026 verdict",
+      "details": "Netguru (June 11): AI code generation impacting frontend roles. Relevant for SSS web dev content and WordPress services demand. STILL OPEN Day 2. NEW DATA: \"Developers Still Matter in 2026\" article (June 5) confirms AI writes 80% of diffs, not jobs. Custom web design still winning per DesignRush (June 5).",
+      "url": "https://news.google.com/rss/search?q=frontend+development+dying+2026",
+      "status": "open"
+    },
+    {
+      "id": "AI-023",
+      "date": "2026-06-11",
+      "division": "INTEL",
+      "impact": 3,
+      "effort": 1,
+      "action": "Monitor Meyer Sound China manufacturing expansion",
+      "details": "Meyer Sound opened new manufacturing facility in Shanghai (June 9) to serve China's growing pro audio demand. Significant industry signal for live sound/PA coverage. STILL OPEN Day 13.",
+      "url": "https://www.audiosexpress.com/news/Meyer-sound-opens-manufacturing-facility-to-serve-chinas-growing-demand",
+      "status": "open"
+    },
+    {
+      "id": "AI-024",
+      "date": "2026-06-24",
+      "division": "INTEL",
+      "impact": 3,
+      "effort": 1,
+      "action": "Track Google I/O 2026 developer announcements impact on web dev",
+      "details": "Google I/O 2026 keynote (May 19) covered AI-first development tools. Relevant for SSS audience increasingly using AI-assisted web tools. Monitor for WordPress/plugin ecosystem impacts. NEW. STILL OPEN Day 0.",
+      "url": "https://blog.google/technology/ai/google-io-2026-developer-keynote/",
+      "status": "open"
+    }
+  ]
+}

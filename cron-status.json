@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-06-25T18:44:00Z",
+  "jobs": [
+    {
+      "id": "cron-001",
+      "name": "Site Health Check",
+      "schedule": "0 */4 * * *",
+      "last_run": null,
+      "last_status": "unknown",
+      "enabled": true
+    },
+    {
+      "id": "cron-002",
+      "name": "SEO Audit - SSZ",
+      "schedule": "0 6 * * 1",
+      "last_run": null,
+      "last_status": "unknown",
+      "enabled": true
+    },
+    {
+      "id": "cron-003",
+      "name": "SEO Audit - Ghetto",
+      "schedule": "0 7 * * 1",
+      "last_run": null,
+      "last_status": "unknown",
+      "enabled": true
+    },
+    {
+      "id": "cron-004",
+      "name": "Weekly Client Reports",
+      "schedule": "0 5 * * 1",
+      "last_run": null,
+      "last_status": "unknown",
+      "enabled": true
+    },
+    {
+      "id": "cron-005",
+      "name": "Action Item Sync",
+      "schedule": "*/30 * * * *",
+      "last_run": null,
+      "last_status": "unknown",
+      "enabled": true
+    },
+    {
+      "id": "cron-006",
+      "name": "Research Intelligence Scan",
+      "schedule": "0 9 * * *",
+      "last_run": null,
+      "last_status": "unknown",
+      "enabled": true
+    }
+  ]
+}

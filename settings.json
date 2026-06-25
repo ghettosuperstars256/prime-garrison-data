@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-06-25T18:44:00Z",
+  "organization": {
+    "name": "Prime Garrison",
+    "slug": "prime-garrison",
+    "plan": "self-hosted"
+  },
+  "sites": [
+    {
+      "name": "Superstarsoundz",
+      "url": "https://superstarsoundz.com",
+      "stack": "wordpress-woocommerce",
+      "hosting": "hostinger",
+      "monitored": true
+    },
+    {
+      "name": "Ghetto Superstars",
+      "url": "https://ghettosuperstars.co",
+      "stack": "wordpress-blocksy-elementor",
+      "hosting": "hostinger",
+      "monitored": true
+    },
+    {
+      "name": "Umar Khan Charity",
+      "url": "https://umarkhancharity.org",
+      "stack": "drupal",
+      "hosting": "cloudflare",
+      "monitored": true
+    }
+  ],
+  "integrations": {
+    "github": {
+      "repo": "ghettosuperstars256/prime-garrison-data",
+      "enabled": true
+    },
+    "telegram": {
+      "enabled": true
+    }
+  }
+}
